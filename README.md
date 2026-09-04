@@ -1,10 +1,10 @@
 # More Human
 
-More Human is an editorial skill: it takes AI-assisted or generic prose and revises it until it reads like someone meant to write it that way — intentional, natural, fitted to the writer and the reader. Meaning stays put. It doesn't invent experience, plant errors, or bolt on decorative slang to fake a pulse.
+More Human is an editorial skill for turning AI-assisted or generic prose into something that sounds intentional, natural, and fitted to its writer and reader. Meaning stays put; it doesn't invent experience, plant errors, or bolt on decorative slang to fake a pulse.
 
 Current version: **0.2.0**
 
-This first release ships as a portable Markdown skill, plus a small, dependency-free prose profiler for evaluation. The profiler reads for rhythm and repetition — it's not an AI-authorship detector, and it doesn't try to be.
+This first release ships as a portable Markdown skill, plus a small, dependency-free prose profiler for evaluation. The profiler reads for rhythm and repetition; it's not an AI-authorship detector, and it doesn't try to be.
 
 ## Why this differs from the baseline
 
@@ -52,7 +52,7 @@ Or hand it two or three samples of your own writing and ask it to match your voi
 More Human runs two typography modes:
 
 - **Natural typography**, the default, strips out conspicuous or repeated chatbot decoration but leaves punctuation alone where it actually fits the writer and the genre.
-- **Clean typography** goes further: em dashes, en dashes, dash-like double hyphens, decorative emoji, arrows, stars, check marks, ornamental bullets, visual dividers, and unnecessary bold mini-headings all go. Symbols that carry real meaning — in mathematics, money, units, code, citations, quotations, trademarks, accessibility text — stay untouched.
+- **Clean typography** goes further: em dashes, en dashes, dash-like double hyphens, decorative emoji, arrows, stars, check marks, ornamental bullets, visual dividers, and unnecessary bold mini-headings all go. Symbols that carry real meaning (in mathematics, money, units, code, citations, quotations, trademarks, accessibility text) stay untouched.
 
 Ask for the stricter mode with something like:
 
@@ -68,12 +68,12 @@ Add `Use plain ASCII punctuation` if you also want curly quotation marks and typ
 
 ### Claude on the web or desktop
 
-1. Zip the whole `more-human` folder — not just `SKILL.md`, since the references and scripts are part of the skill.
+1. Zip the whole `more-human` folder, not just `SKILL.md`: the references and scripts are part of the skill.
 2. In Claude, turn on **Code execution and file creation** if your plan requires it.
 3. Open **Customize > Skills**.
 4. Click **+**, then **Create skill**, then **Upload a skill**.
 5. Upload `more-human.zip` and enable it.
-6. Ask Claude to `Use More Human`, or just describe a matching editing task — Claude can pick the skill on its own.
+6. Ask Claude to `Use More Human`, or just describe a matching editing task; Claude can pick the skill on its own.
 
 Anthropic stores custom skills separately across claude.ai, Claude Code, and the Claude API, so installing it on one surface won't install it on the others. See Anthropic's [guide to using skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) and [Agent Skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview).
 
@@ -93,7 +93,7 @@ mkdir -p .claude/skills
 cp -R /path/to/more-human .claude/skills/more-human
 ```
 
-If the skill doesn't show up, start a new session — Claude Code discovers folders under `~/.claude/skills/` and `.claude/skills/` automatically.
+If the skill doesn't show up, start a new session: Claude Code discovers folders under `~/.claude/skills/` and `.claude/skills/` automatically.
 
 ## Install in ChatGPT and Codex
 
@@ -152,11 +152,11 @@ A skill is the right first form: it's transparent, portable, easy to edit, and i
 2. **A style-profile builder.** Turn a consented set of writing samples into a small, editable profile, keeping stable voice separate from email, essay, documentation, and social registers.
 3. **An API or middleware service.** Slot More Human in after generation in a content pipeline, with structured fields for source text, audience, genre, intensity, protected spans, and a factual ledger.
 4. **Editor integrations.** A VS Code extension, browser extension, Google Docs or Word add-in, or CMS action, each offering `light`, `standard`, and `strong` edits as tracked changes.
-5. **A local application.** Useful for private writing samples and regulated text — it could run a local model, or redact sensitive spans before anything reaches a hosted one.
+5. **A local application.** Useful for private writing samples and regulated text: it could run a local model, or redact sensitive spans before anything reaches a hosted one.
 6. **An evaluation harness.** Blinded, genre-balanced regression cases that measure semantic defects separately from reader preference, and never optimise around AI-detector scores.
 
 For a production system, run a two-stage pipeline: build a meaning ledger first, then rewrite, then check the revision against that ledger. High-stakes or long-form work is worth a separate verification pass on top.
 
 ## Limits
 
-More Human can't prove who wrote a passage, and it shouldn't be marketed as a way to dodge AI detection or misrepresent authorship. What it actually offers is narrower and more useful: better editing, a stronger voice, more natural rhythm, fewer generic model habits — without touching what the writer meant to say.
+More Human can't prove who wrote a passage, and it shouldn't be marketed as a way to dodge AI detection or misrepresent authorship. What it actually offers is narrower and more useful: better editing, a stronger voice, more natural rhythm, fewer generic model habits, without touching what the writer meant to say.
