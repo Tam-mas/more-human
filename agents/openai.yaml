@@ -1,0 +1,4 @@
+interface:
+  display_name: "More Human"
+  short_description: "Make prose sound natural and recognisably yours"
+  default_prompt: "Use $more-human to revise this text so it sounds natural while preserving its meaning."
