@@ -2,7 +2,7 @@
 
 More Human is an editorial skill for turning AI-assisted or generic prose into something that sounds intentional, natural, and fitted to its writer and reader. Meaning stays put; it doesn't invent experience, plant errors, or bolt on decorative slang to fake a pulse.
 
-Current version: **0.2.0**
+Current version: **0.3.0**
 
 This first release ships as a portable Markdown skill, plus a small, dependency-free prose profiler for evaluation. The profiler reads for rhythm and repetition; it's not an AI-authorship detector, and it doesn't try to be.
 
@@ -17,6 +17,7 @@ The reference Humanizer project has a strong catalogue of recurring AI tells and
 - revision happens at paragraph and argument level, not by synonym substitution
 - the default response is the finished text, so the skill composes into other tasks
 - diagnostics stay separate from authorship claims and detector evasion
+- a defect of substance gets flagged, never smoothed over: polishing an unsound sentence only makes it harder to catch
 
 ## Package
 
@@ -25,6 +26,7 @@ more-human/
 ├── SKILL.md
 ├── agents/openai.yaml
 ├── references/
+│   ├── machine-residue.md
 │   ├── quality-checks.md
 │   ├── rewrite-guide.md
 │   └── voice-matching.md

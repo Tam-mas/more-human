@@ -14,7 +14,21 @@ Compare source and revision for:
 - cause, correlation, contrast, and attribution
 - promised actions and deadlines
 
+Check attribution strength as carefully as the claims themselves. A revision that turns one named source into `researchers`, widens a closed list with `such as`, or upgrades a single review into `critics`, has changed the evidence even though every fact survives. Count the sources the source text actually supports.
+
 Any unsupported change is a defect, even if the new sentence reads better.
+
+## Defects the rewrite must not hide
+
+Check that editing has not removed the reader's ability to see a problem:
+
+- unsupported claims that now read as settled
+- attributions that were vague and are now merely fluent
+- citations that cannot be resolved, or that do not support the sentence attached to them
+- placeholders and missing values silently filled
+- speculation about what sources do not say, presented as a finding
+
+A passage can improve on every stylistic measure and get worse overall. Where the source is unsound, the correct output is a clear rewrite plus a note about the defect, never a smoother version of the same error.
 
 ## Context fit
 
@@ -50,6 +64,17 @@ For product testing, create a blinded set across several genres. Ask reviewers t
 5. preference between source and revision
 
 Also record factual defects and protected-format breakage as hard failures. Keep reviewer preference separate from claims about whether text was written by a person. AI detectors are not a reliable quality metric.
+
+## Why authorship claims stay out of scope
+
+The separation is not squeamishness. It reflects what the evidence supports:
+
+- automated detectors beat chance but carry error rates high enough to ruin an individual case, and paraphrasing or reformatting degrades them further
+- people are close to chance at the same task, and readers who are confident are not reliably better
+- human and machine prose are converging, because writers read model output all day and some of them adjust toward it, or away from it, on purpose
+- the specific markers move: a word that flagged a model in 2023 may say nothing in 2026
+
+None of this makes the patterns useless. It makes them evidence about how a passage reads, not about who produced it. Report what the prose does. Do not report a verdict on its origin, and do not let a reviewer's guess about authorship stand in for a judgement about quality.
 
 Run regression cases for numbers, citations, hedged claims, negative statements, technical terms, quotations, Markdown links, code fences, tables, and very short copy.
 

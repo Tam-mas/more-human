@@ -21,6 +21,26 @@ AI-assisted prose often attaches interpretation without earning it: trailing `-i
 
 Do not replace one decorative abstraction with another. Turn it into a specific relationship, or cut it.
 
+### Inflated attribution
+
+Generated prose credits opinions to an authority it cannot name, and inflates how many people hold them: `experts argue`, `observers have noted`, `industry reports suggest`, `several publications`, `critics have described`, `scholars generally agree`. One source becomes a consensus. A closed list acquires a `such as` and becomes an open one.
+
+Treat this as a meaning defect, not a style defect. `Some researchers question the finding` and `one 2019 paper questions the finding` are different claims, and the second is the one the source can support.
+
+The repair depends on what the source actually contains:
+
+- if it names the holder of the view, name them
+- if it supports one source, say one
+- if it supports nothing, keep the claim as it stands and flag it
+
+Do not resolve the vagueness by inventing an attribution that sounds plausible. Do not quietly delete a hedge to sidestep the problem either, because that converts an unsupported opinion into a bare assertion.
+
+### Coverage in place of content
+
+A related habit substitutes evidence that a subject was written about for evidence about the subject: the profile appeared in trade publications, the work received independent coverage, the person maintains an active social media presence, the study was widely cited. The reader learns that attention exists but nothing about what the attention said.
+
+Where the source gives the substance, use it. Where it gives only the fact of coverage, keep that fact small and specific rather than letting it stand in for a description.
+
 ### Model-shaped discourse
 
 Common clusters include:
@@ -30,7 +50,9 @@ Common clusters include:
 - forcing parallel lists or groups of three
 - repeating the conclusion in slightly different words
 - raising an implausible objection or alternative only to dismiss it
-- using `not only X but Y`, `it is not X, it is Y`, or a row of clipped fragments for drama
+- using `not only X but Y`, `it is not X, it is Y`, `X rather than Y`, or a row of clipped fragments for drama
+- correcting a misconception the reader never held
+- conceding that a subject is minor, then explaining its importance anyway
 - closing with an offer to continue, a reassurance, or a generic summary
 
 Keep real objections, meaningful contrasts, useful signposting, and deliberate repetition. The issue is empty structure, not the construction itself.
@@ -40,6 +62,20 @@ Keep real objections, meaningful contrasts, useful signposting, and deliberate r
 Words such as `crucial`, `pivotal`, `vibrant`, `delve`, `showcase`, `underscore`, `landscape`, `tapestry`, `foster`, `enhance`, and `leverage` can accumulate in generated prose. A single occurrence may be exact. Rewrite the cluster, not the token.
 
 Prefer the verb that names the action. `Is`, `has`, and `does` are often better than `serves as`, `boasts`, or `facilitates`, but variety is not a reason to flatten precise language.
+
+The vocabulary drifts, which is the strongest argument against keeping a fixed list. `Delve` was the notorious marker of 2023 and early 2024 and had largely disappeared by 2025. Output from the middle of that decade leans instead on `emphasising`, `highlighting`, `showcasing`, `enhance`, and `align with`, and different vendors have different favourites. Any specific list, including this one, describes a moment rather than a rule, so read for density and co-occurrence: several of these in one short passage says more than any single word ever does.
+
+### Avoided copulas
+
+Generated prose reaches past `is` and `has` for something that sounds weightier: `serves as`, `stands as`, `functions as`, `represents`, `marks`, `boasts`, `features`, `offers`, `maintains`. Definitions acquire `refers to` as though the subject were the word rather than the thing. Plain statements grow into small narratives, so `was a candidate` becomes `ventured into politics as a candidate`.
+
+The effect is a sentence that promises more than it delivers. Restore the copula where the source supports the simpler claim. Keep the fuller verb when it carries real information: a building that genuinely functions as something other than what it was built for is worth saying that way.
+
+### Vague association
+
+Related habit, different mechanism: rather than stating a relationship, the prose gestures at one. Someone is `associated with` an organisation, `connected to` a project, `linked with` a movement, or `identified as being involved in` leadership.
+
+Ask what the actual relationship is. If the source says a person ran a company, say so. If the source is genuinely vague, keep the vagueness but make it visible as vagueness rather than dressing it as a finding, and flag it if the imprecision looks load-bearing.
 
 ### Unnaturally even rhythm
 
@@ -60,6 +96,8 @@ Generated responses often overuse em dashes, emoji, arrows, check marks, sparkle
 An em dash is not inherently artificial. Keep occasional dashes when the writer uses them naturally or the sentence benefits from the interruption. When clean typography is requested, replace every unprotected em dash, en dash, and dash-like double hyphen with ordinary punctuation or a recast sentence.
 
 Never remove a meaningful symbol merely to simplify the page. Mathematical operators, negative signs, currency symbols, units, citations, trademarks, accessibility marks, code, and literal quotations may be part of the content.
+
+Symbols that arrived with the tool rather than the writer are a separate matter, and so are stray citation markers, unfilled placeholders, and copied interface formatting. See [machine-residue.md](machine-residue.md).
 
 ### False warmth or counterfeit personality
 
